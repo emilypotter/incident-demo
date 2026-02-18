@@ -1,0 +1,10 @@
+{
+  "name": "incident-demo-repo",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/test.js"
+  }
+}
